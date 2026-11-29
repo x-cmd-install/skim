@@ -38,22 +38,22 @@ Total: **38,818** lines of code across **165** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 7,024 · **Forks**: 263 · **Open issues**: 497 · **Contributors**: 107
+- **Stars**: 7,024 · **Forks**: 264 · **Open issues**: 497 · **Contributors**: 107
 
 ## Totals (cumulative)
 
-- **Releases**: 161 · **Merged PRs**: 581 · **Open PRs**: 3 · **Closed issues**: 491 · **Open issues**: 6 · **Commits**: 1780
+- **Releases**: 161 · **Merged PRs**: 581 · **Open PRs**: 4 · **Closed issues**: 491 · **Open issues**: 6 · **Commits**: 1780
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-29 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-09-29 | 4 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-08-30 | 7 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-01 | 28 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-03 | 93 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2024-12-08 | 100 | 0 | 0 | 0 | 0 | 0 |
+| 30d | 2026-10-30 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-09-30 | 4 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-08-31 | 7 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-02 | 28 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2025-12-04 | 93 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2024-12-09 | 100 | 0 | 0 | 0 | 0 | 0 |
 
 ## Release assets
 
@@ -95,4 +95,4 @@ Install metadata for skim lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261128.yml` · 2026-11-28T08:13:18Z._
+_Snapshot: `data/card/261129.yml` · 2026-11-29T07:28:40Z._
