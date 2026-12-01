@@ -24,6 +24,16 @@ Total: **40,090** lines of code across **169** files in the top 5 languages.
 | Zsh | 566 | 34 | 49 | 2 |
 | Toml | 310 | 58 | 38 | 5 |
 
+## OpenSSF Scorecard
+
+Overall score: **4.7 / 10**
+
+Lowest-scoring checks:
+
+- **Code-Review** (3/10) — Found 6/17 approved changesets -- score normalized to 3
+- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
+- **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
+
 ## Source
 
 - **Upstream**: <https://github.com/lotabout/skim>
@@ -38,22 +48,22 @@ Total: **40,090** lines of code across **169** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 7,025 · **Forks**: 264 · **Open issues**: 497 · **Contributors**: 107
+- **Stars**: 7,028 · **Forks**: 264 · **Open issues**: 497 · **Contributors**: 107
 
 ## Totals (cumulative)
 
-- **Releases**: 161 · **Merged PRs**: 584 · **Open PRs**: 2 · **Closed issues**: 492 · **Open issues**: 5 · **Commits**: 1783
+- **Releases**: 161 · **Merged PRs**: 584 · **Open PRs**: 3 · **Closed issues**: 492 · **Open issues**: 5 · **Commits**: 1783
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-01 | 4 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-01 | 7 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-03 | 28 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-05 | 93 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2024-12-10 | 100 | 0 | 0 | 0 | 0 | 0 |
+| 30d | 2026-11-01 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-02 | 4 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-02 | 7 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-04 | 28 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2025-12-06 | 93 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2024-12-11 | 100 | 0 | 0 | 0 | 0 | 0 |
 
 ## Release assets
 
@@ -95,4 +105,4 @@ Install metadata for skim lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261130.yml` · 2026-11-30T09:02:46Z._
+_Snapshot: `data/card/261201.yml` · 2026-12-01T17:26:55Z._
