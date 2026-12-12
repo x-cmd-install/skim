@@ -14,15 +14,15 @@ x install skim
 
 ## Code insight
 
-Total: **40,211** lines of code across **169** files in the top 5 languages.
+Total: **40,369** lines of code across **170** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 37,309 | 3,111 | 5,022 | 159 |
+| Rust | 37,404 | 3,122 | 5,033 | 160 |
 | VimScript | 856 | 28 | 61 | 1 |
 | Bash | 756 | 32 | 49 | 2 |
 | Zsh | 563 | 34 | 49 | 2 |
-| Toml | 309 | 58 | 39 | 5 |
+| Toml | 308 | 58 | 39 | 5 |
 
 ## Source
 
@@ -42,18 +42,18 @@ Total: **40,211** lines of code across **169** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 161 · **Merged PRs**: 586 · **Open PRs**: 3 · **Closed issues**: 492 · **Open issues**: 5 · **Commits**: 1785
+- **Releases**: 161 · **Merged PRs**: 590 · **Open PRs**: 3 · **Closed issues**: 492 · **Open issues**: 5 · **Commits**: 1789
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-11 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-12 | 2 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-12 | 6 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-14 | 28 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-16 | 93 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2024-12-21 | 100 | 0 | 0 | 0 | 0 | 0 |
+| 30d | 2026-11-12 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-13 | 2 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-13 | 6 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-15 | 28 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2025-12-17 | 93 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2024-12-22 | 100 | 0 | 0 | 0 | 0 | 0 |
 
 ## Release assets
 
@@ -95,4 +95,4 @@ Install metadata for skim lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261211.yml` · 2026-12-11T15:10:20Z._
+_Snapshot: `data/card/261212.yml` · 2026-12-12T14:56:52Z._
