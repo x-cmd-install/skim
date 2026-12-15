@@ -14,14 +14,14 @@ x install skim
 
 ## Code insight
 
-Total: **40,395** lines of code across **170** files in the top 5 languages.
+Total: **41,782** lines of code across **171** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 37,425 | 3,126 | 5,034 | 160 |
+| Rust | 38,793 | 3,109 | 5,172 | 161 |
 | VimScript | 856 | 28 | 61 | 1 |
-| Bash | 756 | 32 | 49 | 2 |
-| Zsh | 563 | 34 | 49 | 2 |
+| Bash | 764 | 32 | 49 | 2 |
+| Zsh | 568 | 34 | 49 | 2 |
 | Toml | 310 | 59 | 40 | 5 |
 
 ## Source
@@ -33,27 +33,27 @@ Total: **40,395** lines of code across **170** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v5.9.0` (2026-10-27)
-- **Last commit**: 2026-12-13
+- **Last commit**: 2026-12-15
 - **Assets in release**: 26
 
 ## Popularity
 
-- **Stars**: 7,037 · **Forks**: 263 · **Open issues**: 497 · **Contributors**: 106
+- **Stars**: 7,038 · **Forks**: 263 · **Open issues**: 497 · **Contributors**: 106
 
 ## Totals (cumulative)
 
-- **Releases**: 161 · **Merged PRs**: 591 · **Open PRs**: 2 · **Closed issues**: 492 · **Open issues**: 5 · **Commits**: 1790
+- **Releases**: 161 · **Merged PRs**: 596 · **Open PRs**: 3 · **Closed issues**: 493 · **Open issues**: 4 · **Commits**: 1798
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-14 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-15 | 2 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-15 | 6 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-17 | 28 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-19 | 93 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2024-12-24 | 100 | 0 | 0 | 0 | 0 | 0 |
+| 30d | 2026-11-15 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-16 | 2 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-16 | 6 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-18 | 27 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2025-12-20 | 93 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2024-12-25 | 100 | 0 | 0 | 0 | 0 | 0 |
 
 ## Release assets
 
@@ -95,4 +95,4 @@ Install metadata for skim lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261214.yml` · 2026-12-14T14:26:46Z._
+_Snapshot: `data/card/261215.yml` · 2026-12-15T19:36:07Z._
