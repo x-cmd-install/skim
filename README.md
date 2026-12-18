@@ -14,11 +14,11 @@ x install skim
 
 ## Code insight
 
-Total: **42,780** lines of code across **172** files in the top 5 languages.
+Total: **42,829** lines of code across **172** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 39,639 | 3,123 | 5,223 | 162 |
+| Rust | 39,688 | 3,127 | 5,226 | 162 |
 | VimScript | 856 | 28 | 61 | 1 |
 | Bash | 821 | 36 | 54 | 3 |
 | Zsh | 589 | 37 | 52 | 3 |
@@ -33,27 +33,27 @@ Total: **42,780** lines of code across **172** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v5.9.0` (2026-10-27)
-- **Last commit**: 2026-12-16
+- **Last commit**: 2026-12-17
 - **Assets in release**: 26
 
 ## Popularity
 
-- **Stars**: 7,038 · **Forks**: 263 · **Open issues**: 497 · **Contributors**: 106
+- **Stars**: 7,041 · **Forks**: 264 · **Open issues**: 497 · **Contributors**: 106
 
 ## Totals (cumulative)
 
-- **Releases**: 161 · **Merged PRs**: 602 · **Open PRs**: 6 · **Closed issues**: 493 · **Open issues**: 4 · **Commits**: 1806
+- **Releases**: 161 · **Merged PRs**: 605 · **Open PRs**: 4 · **Closed issues**: 493 · **Open issues**: 4 · **Commits**: 1809
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-17 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-18 | 2 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-18 | 6 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-20 | 27 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-22 | 93 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2024-12-27 | 100 | 0 | 0 | 0 | 0 | 0 |
+| 30d | 2026-11-18 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-19 | 2 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-19 | 6 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-21 | 27 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2025-12-23 | 93 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2024-12-28 | 100 | 0 | 0 | 0 | 0 | 0 |
 
 ## Release assets
 
@@ -95,4 +95,4 @@ Install metadata for skim lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261217.yml` · 2026-12-17T07:58:46Z._
+_Snapshot: `data/card/261218.yml` · 2026-12-18T05:23:18Z._
