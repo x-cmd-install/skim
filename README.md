@@ -48,7 +48,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 7,045 · **Forks**: 265 · **Open issues**: 497 · **Contributors**: 107
+- **Stars**: 7,048 · **Forks**: 265 · **Open issues**: 497 · **Contributors**: 107
 
 ## Totals (cumulative)
 
@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-23 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-24 | 1 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-24 | 5 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-26 | 26 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-28 | 93 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2025-01-02 | 100 | 0 | 0 | 0 | 0 | 0 |
+| 30d | 2026-11-24 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-25 | 1 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-25 | 5 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-27 | 26 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2025-12-29 | 93 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2025-01-03 | 100 | 0 | 0 | 0 | 0 | 0 |
 
 ## Release assets
 
@@ -105,4 +105,4 @@ Install metadata for skim lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261223.yml` · 2026-12-23T06:05:26Z._
+_Snapshot: `data/card/261224.yml` · 2026-12-24T06:09:23Z._
