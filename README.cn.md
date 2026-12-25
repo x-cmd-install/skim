@@ -24,16 +24,6 @@ x install skim
 | Zsh | 589 | 37 | 52 | 3 |
 | Fish | 361 | 30 | 26 | 3 |
 
-## OpenSSF Scorecard 评分
-
-总评分: **4.7 / 10**
-
-评分最低的几项:
-
-- **Code-Review** (3/10) — Found 6/17 approved changesets -- score normalized to 3
-- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
-- **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
-
 ## 源代码
 
 - **上游仓库**: <https://github.com/lotabout/skim>
@@ -48,7 +38,7 @@ x install skim
 
 ## 流行度
 
-- **Star**: 7,048 · **Fork**: 265 · **开放 issue**: 497 · **贡献者**: 107
+- **Star**: 7,050 · **Fork**: 265 · **开放 issue**: 497 · **贡献者**: 107
 
 ## 累计统计
 
@@ -58,12 +48,12 @@ x install skim
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-24 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-25 | 1 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-25 | 5 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-27 | 26 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-29 | 93 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2025-01-03 | 100 | 0 | 0 | 0 | 0 | 0 |
+| 30d | 2026-11-25 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-26 | 1 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-26 | 5 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-28 | 26 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2025-12-30 | 93 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2025-01-04 | 100 | 0 | 0 | 0 | 0 | 0 |
 
 ## Release 资产
 
@@ -105,4 +95,4 @@ skim 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261224.yml` · 2026-12-24T06:09:24Z._
+_数据快照: `data/card/261225.yml` · 2026-12-25T06:00:45Z._
