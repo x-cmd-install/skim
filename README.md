@@ -14,11 +14,11 @@ x install skim
 
 ## Code insight
 
-Total: **43,684** lines of code across **174** files in the top 5 languages.
+Total: **44,504** lines of code across **177** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 40,489 | 3,158 | 5,291 | 163 |
+| Rust | 41,303 | 3,135 | 5,287 | 166 |
 | VimScript | 910 | 19 | 53 | 2 |
 | Bash | 821 | 36 | 54 | 3 |
 | Zsh | 589 | 37 | 52 | 3 |
@@ -42,59 +42,62 @@ Lowest-scoring checks:
 
 ## Release
 
-- **Latest**: `v5.9.0` (2026-10-27)
-- **Last commit**: 2026-12-29
-- **Assets in release**: 26
+- **Latest**: `v6.0.1` (2026-12-30)
+- **Last commit**: 2026-12-30
+- **Assets in release**: 29
 
 ## Popularity
 
-- **Stars**: 7,056 · **Forks**: 266 · **Open issues**: 497 · **Contributors**: 109
+- **Stars**: 7,056 · **Forks**: 268 · **Open issues**: 497 · **Contributors**: 111
 
 ## Totals (cumulative)
 
-- **Releases**: 161 · **Merged PRs**: 613 · **Open PRs**: 5 · **Closed issues**: 493 · **Open issues**: 4 · **Commits**: 1818
+- **Releases**: 163 · **Merged PRs**: 619 · **Open PRs**: 2 · **Closed issues**: 493 · **Open issues**: 4 · **Commits**: 1824
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-30 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-31 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-10-01 | 4 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-07-03 | 24 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2026-01-04 | 93 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2025-01-09 | 100 | 0 | 0 | 0 | 0 | 0 |
+| 30d | 2026-12-01 | 2 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-11-01 | 2 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-10-02 | 6 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-07-04 | 26 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2026-01-05 | 95 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2025-01-10 | 100 | 0 | 0 | 0 | 0 | 0 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [dist-manifest.json](https://github.com/lotabout/skim/releases/download/v5.9.0/dist-manifest.json) | 27.3 KiB | `other` |
-| [sha256.sum](https://github.com/lotabout/skim/releases/download/v5.9.0/sha256.sum) | 890 B | `other` |
-| [skim-5.9.0-1.aarch64.rpm](https://github.com/lotabout/skim/releases/download/v5.9.0/skim-5.9.0-1.aarch64.rpm) | 2.2 MiB | `runtime/rpm/aarch64` |
-| [skim-5.9.0-1.x86_64.rpm](https://github.com/lotabout/skim/releases/download/v5.9.0/skim-5.9.0-1.x86_64.rpm) | 2.7 MiB | `runtime/rpm/x86_64` |
-| [skim-aarch64-apple-darwin.tar.xz](https://github.com/lotabout/skim/releases/download/v5.9.0/skim-aarch64-apple-darwin.tar.xz) | 1.8 MiB | `native/darwin/arm64` |
-| [skim-aarch64-apple-darwin.tar.xz.sha256](https://github.com/lotabout/skim/releases/download/v5.9.0/skim-aarch64-apple-darwin.tar.xz.sha256) | 100 B | `native/darwin/arm64` |
-| [skim-aarch64-unknown-linux-gnu.tar.xz](https://github.com/lotabout/skim/releases/download/v5.9.0/skim-aarch64-unknown-linux-gnu.tar.xz) | 1.9 MiB | `native/linux/arm64/glibc` |
-| [skim-aarch64-unknown-linux-gnu.tar.xz.sha256](https://github.com/lotabout/skim/releases/download/v5.9.0/skim-aarch64-unknown-linux-gnu.tar.xz.sha256) | 105 B | `native/linux/arm64/glibc` |
-| [skim-aarch64-unknown-linux-musl.tar.xz](https://github.com/lotabout/skim/releases/download/v5.9.0/skim-aarch64-unknown-linux-musl.tar.xz) | 1.9 MiB | `native/linux/arm64/musl` |
-| [skim-aarch64-unknown-linux-musl.tar.xz.sha256](https://github.com/lotabout/skim/releases/download/v5.9.0/skim-aarch64-unknown-linux-musl.tar.xz.sha256) | 106 B | `native/linux/arm64/musl` |
-| [skim-installer.ps1](https://github.com/lotabout/skim/releases/download/v5.9.0/skim-installer.ps1) | 21.6 KiB | `other` |
-| [skim-installer.sh](https://github.com/lotabout/skim/releases/download/v5.9.0/skim-installer.sh) | 55.6 KiB | `other` |
-| [skim-x86_64-apple-darwin.tar.xz](https://github.com/lotabout/skim/releases/download/v5.9.0/skim-x86_64-apple-darwin.tar.xz) | 2.3 MiB | `native/darwin/x64` |
-| [skim-x86_64-apple-darwin.tar.xz.sha256](https://github.com/lotabout/skim/releases/download/v5.9.0/skim-x86_64-apple-darwin.tar.xz.sha256) | 99 B | `native/darwin/x64` |
-| [skim-x86_64-pc-windows-msvc.msi](https://github.com/lotabout/skim/releases/download/v5.9.0/skim-x86_64-pc-windows-msvc.msi) | 3.8 MiB | `native/win/x64` |
-| [skim-x86_64-pc-windows-msvc.msi.sha256](https://github.com/lotabout/skim/releases/download/v5.9.0/skim-x86_64-pc-windows-msvc.msi.sha256) | 99 B | `native/win/x64` |
-| [skim-x86_64-pc-windows-msvc.zip](https://github.com/lotabout/skim/releases/download/v5.9.0/skim-x86_64-pc-windows-msvc.zip) | 3.7 MiB | `native/win/x64` |
-| [skim-x86_64-pc-windows-msvc.zip.sha256](https://github.com/lotabout/skim/releases/download/v5.9.0/skim-x86_64-pc-windows-msvc.zip.sha256) | 99 B | `native/win/x64` |
-| [skim-x86_64-unknown-linux-gnu.tar.xz](https://github.com/lotabout/skim/releases/download/v5.9.0/skim-x86_64-unknown-linux-gnu.tar.xz) | 2.4 MiB | `native/linux/x64/glibc` |
-| [skim-x86_64-unknown-linux-gnu.tar.xz.sha256](https://github.com/lotabout/skim/releases/download/v5.9.0/skim-x86_64-unknown-linux-gnu.tar.xz.sha256) | 104 B | `native/linux/x64/glibc` |
-| [skim-x86_64-unknown-linux-musl.tar.xz](https://github.com/lotabout/skim/releases/download/v5.9.0/skim-x86_64-unknown-linux-musl.tar.xz) | 2.5 MiB | `native/linux/x64/musl` |
-| [skim-x86_64-unknown-linux-musl.tar.xz.sha256](https://github.com/lotabout/skim/releases/download/v5.9.0/skim-x86_64-unknown-linux-musl.tar.xz.sha256) | 105 B | `native/linux/x64/musl` |
-| [skim_5.9.0-1_amd64.deb](https://github.com/lotabout/skim/releases/download/v5.9.0/skim_5.9.0-1_amd64.deb) | 2.4 MiB | `runtime/deb/amd64` |
-| [skim_5.9.0-1_arm64.deb](https://github.com/lotabout/skim/releases/download/v5.9.0/skim_5.9.0-1_arm64.deb) | 1.9 MiB | `runtime/deb/arm64` |
-| [source.tar.gz](https://github.com/lotabout/skim/releases/download/v5.9.0/source.tar.gz) | 1.2 MiB | `native/unknown` |
-| [source.tar.gz.sha256](https://github.com/lotabout/skim/releases/download/v5.9.0/source.tar.gz.sha256) | 81 B | `other` |
+| [sha256.sum](https://github.com/lotabout/skim/releases/download/v6.0.1/sha256.sum) | 1.1 KiB | `other` |
+| [skim-6.0.1-1.aarch64.rpm](https://github.com/lotabout/skim/releases/download/v6.0.1/skim-6.0.1-1.aarch64.rpm) | 1.6 MiB | `runtime/rpm/aarch64` |
+| [skim-6.0.1-1.x86_64.rpm](https://github.com/lotabout/skim/releases/download/v6.0.1/skim-6.0.1-1.x86_64.rpm) | 1.7 MiB | `runtime/rpm/x86_64` |
+| [skim-aarch64-apple-darwin.tar.xz](https://github.com/lotabout/skim/releases/download/v6.0.1/skim-aarch64-apple-darwin.tar.xz) | 1.3 MiB | `native/darwin/arm64` |
+| [skim-aarch64-apple-darwin.tar.xz.sha256](https://github.com/lotabout/skim/releases/download/v6.0.1/skim-aarch64-apple-darwin.tar.xz.sha256) | 100 B | `native/darwin/arm64` |
+| [skim-aarch64-pc-windows-msvc.msi](https://github.com/lotabout/skim/releases/download/v6.0.1/skim-aarch64-pc-windows-msvc.msi) | 2.3 MiB | `native/win/arm64` |
+| [skim-aarch64-pc-windows-msvc.msi.sha256](https://github.com/lotabout/skim/releases/download/v6.0.1/skim-aarch64-pc-windows-msvc.msi.sha256) | 100 B | `native/win/arm64` |
+| [skim-aarch64-pc-windows-msvc.zip](https://github.com/lotabout/skim/releases/download/v6.0.1/skim-aarch64-pc-windows-msvc.zip) | 2.2 MiB | `native/win/arm64` |
+| [skim-aarch64-pc-windows-msvc.zip.sha256](https://github.com/lotabout/skim/releases/download/v6.0.1/skim-aarch64-pc-windows-msvc.zip.sha256) | 100 B | `native/win/arm64` |
+| [skim-aarch64-unknown-linux-gnu.tar.xz](https://github.com/lotabout/skim/releases/download/v6.0.1/skim-aarch64-unknown-linux-gnu.tar.xz) | 1.4 MiB | `native/linux/arm64/glibc` |
+| [skim-aarch64-unknown-linux-gnu.tar.xz.sha256](https://github.com/lotabout/skim/releases/download/v6.0.1/skim-aarch64-unknown-linux-gnu.tar.xz.sha256) | 105 B | `native/linux/arm64/glibc` |
+| [skim-aarch64-unknown-linux-musl.tar.xz](https://github.com/lotabout/skim/releases/download/v6.0.1/skim-aarch64-unknown-linux-musl.tar.xz) | 1.4 MiB | `native/linux/arm64/musl` |
+| [skim-aarch64-unknown-linux-musl.tar.xz.sha256](https://github.com/lotabout/skim/releases/download/v6.0.1/skim-aarch64-unknown-linux-musl.tar.xz.sha256) | 106 B | `native/linux/arm64/musl` |
+| [skim-installer.ps1](https://github.com/lotabout/skim/releases/download/v6.0.1/skim-installer.ps1) | 21.9 KiB | `other` |
+| [skim-installer.sh](https://github.com/lotabout/skim/releases/download/v6.0.1/skim-installer.sh) | 62.8 KiB | `other` |
+| [skim-x86_64-apple-darwin.tar.xz](https://github.com/lotabout/skim/releases/download/v6.0.1/skim-x86_64-apple-darwin.tar.xz) | 1.5 MiB | `native/darwin/x64` |
+| [skim-x86_64-apple-darwin.tar.xz.sha256](https://github.com/lotabout/skim/releases/download/v6.0.1/skim-x86_64-apple-darwin.tar.xz.sha256) | 99 B | `native/darwin/x64` |
+| [skim-x86_64-pc-windows-msvc.msi](https://github.com/lotabout/skim/releases/download/v6.0.1/skim-x86_64-pc-windows-msvc.msi) | 2.4 MiB | `native/win/x64` |
+| [skim-x86_64-pc-windows-msvc.msi.sha256](https://github.com/lotabout/skim/releases/download/v6.0.1/skim-x86_64-pc-windows-msvc.msi.sha256) | 99 B | `native/win/x64` |
+| [skim-x86_64-pc-windows-msvc.zip](https://github.com/lotabout/skim/releases/download/v6.0.1/skim-x86_64-pc-windows-msvc.zip) | 2.3 MiB | `native/win/x64` |
+| [skim-x86_64-pc-windows-msvc.zip.sha256](https://github.com/lotabout/skim/releases/download/v6.0.1/skim-x86_64-pc-windows-msvc.zip.sha256) | 99 B | `native/win/x64` |
+| [skim-x86_64-unknown-linux-gnu.tar.xz](https://github.com/lotabout/skim/releases/download/v6.0.1/skim-x86_64-unknown-linux-gnu.tar.xz) | 1.6 MiB | `native/linux/x64/glibc` |
+| [skim-x86_64-unknown-linux-gnu.tar.xz.sha256](https://github.com/lotabout/skim/releases/download/v6.0.1/skim-x86_64-unknown-linux-gnu.tar.xz.sha256) | 104 B | `native/linux/x64/glibc` |
+| [skim-x86_64-unknown-linux-musl.tar.xz](https://github.com/lotabout/skim/releases/download/v6.0.1/skim-x86_64-unknown-linux-musl.tar.xz) | 1.7 MiB | `native/linux/x64/musl` |
+| [skim-x86_64-unknown-linux-musl.tar.xz.sha256](https://github.com/lotabout/skim/releases/download/v6.0.1/skim-x86_64-unknown-linux-musl.tar.xz.sha256) | 105 B | `native/linux/x64/musl` |
+| [skim_6.0.1-1_amd64.deb](https://github.com/lotabout/skim/releases/download/v6.0.1/skim_6.0.1-1_amd64.deb) | 1.6 MiB | `runtime/deb/amd64` |
+| [skim_6.0.1-1_arm64.deb](https://github.com/lotabout/skim/releases/download/v6.0.1/skim_6.0.1-1_arm64.deb) | 1.4 MiB | `runtime/deb/arm64` |
+| [source.tar.gz](https://github.com/lotabout/skim/releases/download/v6.0.1/source.tar.gz) | 1.3 MiB | `native/unknown` |
+| [source.tar.gz.sha256](https://github.com/lotabout/skim/releases/download/v6.0.1/source.tar.gz.sha256) | 81 B | `other` |
 
 ## Improve this data
 
@@ -105,4 +108,4 @@ Install metadata for skim lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261230.yml` · 2026-12-30T06:26:30Z._
+_Snapshot: `data/card/261231.yml` · 2026-12-31T06:21:13Z._
